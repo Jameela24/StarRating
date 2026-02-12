@@ -1,0 +1,14 @@
+C:\Users\jamee\source\repos\StarRating\StarRating\bin\Debug\net10.0\StarRating.exe
+C:\Users\jamee\source\repos\StarRating\StarRating\bin\Debug\net10.0\StarRating.deps.json
+C:\Users\jamee\source\repos\StarRating\StarRating\bin\Debug\net10.0\StarRating.runtimeconfig.json
+C:\Users\jamee\source\repos\StarRating\StarRating\bin\Debug\net10.0\StarRating.dll
+C:\Users\jamee\source\repos\StarRating\StarRating\bin\Debug\net10.0\StarRating.pdb
+C:\Users\jamee\source\repos\StarRating\StarRating\obj\Debug\net10.0\StarRating.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jamee\source\repos\StarRating\StarRating\obj\Debug\net10.0\StarRating.AssemblyInfoInputs.cache
+C:\Users\jamee\source\repos\StarRating\StarRating\obj\Debug\net10.0\StarRating.AssemblyInfo.cs
+C:\Users\jamee\source\repos\StarRating\StarRating\obj\Debug\net10.0\StarRating.csproj.CoreCompileInputs.cache
+C:\Users\jamee\source\repos\StarRating\StarRating\obj\Debug\net10.0\StarRating.dll
+C:\Users\jamee\source\repos\StarRating\StarRating\obj\Debug\net10.0\refint\StarRating.dll
+C:\Users\jamee\source\repos\StarRating\StarRating\obj\Debug\net10.0\StarRating.pdb
+C:\Users\jamee\source\repos\StarRating\StarRating\obj\Debug\net10.0\StarRating.genruntimeconfig.cache
+C:\Users\jamee\source\repos\StarRating\StarRating\obj\Debug\net10.0\ref\StarRating.dll
